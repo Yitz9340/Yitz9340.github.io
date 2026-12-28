@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.yitz.fixloop",
+      "sha256_cert_fingerprints": ["12:C7:1A:5B:33:8A:72:E4:81:72:AA:88:B6:69:72:A7:C6:60:4D:21:F2:1D:3F:8E:14:1F:AD:2F:A2:7B:1F:A6"]
+    }
+  }
+]
